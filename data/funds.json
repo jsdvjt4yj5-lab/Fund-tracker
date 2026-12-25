@@ -1,6 +1,6 @@
 {
   "source": "https://sslsecure.maybank.com.sg/scripts/mbb_ut_pricelist.jsp",
-  "last_scraped": "2026-12-25T05:10:31+00:00",
+  "last_scraped": "2026-12-25T18:29:56+00:00",
   "matched_count": 66,
   "unmatched_count": 4,
   "funds": [
@@ -99,7 +99,7 @@
       "manager": "FIL INVESTMENT MANAGEMENT (S) LTD",
       "currency": "SGD",
       "price": 0.932,
-      "price_date": "23 Dec 2026",
+      "price_date": "24 Dec 2026",
       "match_confidence": 0.597,
       "needs_review": true
     },
@@ -175,8 +175,8 @@
       "matched_fund_name": "FIDELITY FUNDS - GLOBAL FINANCIAL SERVICES FUND A-ACC-SGD",
       "manager": "FIL INVESTMENT MANAGEMENT (S) LTD",
       "currency": "SGD",
-      "price": 2.79,
-      "price_date": "23 Dec 2026",
+      "price": 2.815,
+      "price_date": "24 Dec 2026",
       "match_confidence": 1.0,
       "needs_review": false
     },
@@ -186,8 +186,8 @@
       "matched_fund_name": "FTSF - FRANKLIN GLOBAL SUKUK FUND A (MDIS) SGD",
       "manager": "TEMPLETON ASSET MANAGEMENT LTD",
       "currency": "SGD",
-      "price": 7.59,
-      "price_date": "23 Dec 2026",
+      "price": 7.58,
+      "price_date": "24 Dec 2026",
       "match_confidence": 0.914,
       "needs_review": false
     },
@@ -197,8 +197,8 @@
       "matched_fund_name": "FTIF - FRANKLIN INCOME FUND A(MDIS) (SGD-H1)",
       "manager": "TEMPLETON ASSET MANAGEMENT LTD",
       "currency": "SGD",
-      "price": 6.03,
-      "price_date": "23 Dec 2026",
+      "price": 6.05,
+      "price_date": "24 Dec 2026",
       "match_confidence": 0.895,
       "needs_review": false
     },
@@ -219,8 +219,8 @@
       "matched_fund_name": "FTIF - FRANKLIN TECHNOLOGY FUND A (ACC) USD",
       "manager": "TEMPLETON ASSET MANAGEMENT LTD",
       "currency": "USD",
-      "price": 69.5,
-      "price_date": "23 Dec 2026",
+      "price": 69.74,
+      "price_date": "24 Dec 2026",
       "match_confidence": 0.935,
       "needs_review": false
     },
@@ -230,8 +230,8 @@
       "matched_fund_name": "FIDELITY FUNDS - ASIA EQUITY ESG FUND SR ACC (SGD)",
       "manager": "FIL INVESTMENT MANAGEMENT (S) LTD",
       "currency": "SGD",
-      "price": 3.049,
-      "price_date": "23 Dec 2026",
+      "price": 3.079,
+      "price_date": "24 Dec 2026",
       "match_confidence": 0.608,
       "needs_review": true
     },
@@ -373,8 +373,8 @@
       "matched_fund_name": "FIDELITY FUNDS - GREATER CHINA FUND (USD)",
       "manager": "FIL INVESTMENT MANAGEMENT (S) LTD",
       "currency": "USD",
-      "price": 299.7,
-      "price_date": "23 Dec 2026",
+      "price": 303.5,
+      "price_date": "24 Dec 2026",
       "match_confidence": 0.657,
       "needs_review": true
     },
@@ -395,8 +395,8 @@
       "matched_fund_name": "FTSF - TEMPLETON SHARIAH GLOBAL EQUITY FUND A (ACC) SGD",
       "manager": "TEMPLETON ASSET MANAGEMENT LTD",
       "currency": "SGD",
-      "price": 20.32,
-      "price_date": "23 Dec 2026",
+      "price": 20.37,
+      "price_date": "24 Dec 2026",
       "match_confidence": 0.619,
       "needs_review": true
     },
@@ -516,8 +516,8 @@
       "matched_fund_name": "NEUBERGER BERMAN STRATEGIC INCOME FUND USD I DISTRIBUTING CLASS",
       "manager": "NEUBERGER BERMAN",
       "currency": "USD",
-      "price": 9.82,
-      "price_date": "23 Dec 2026",
+      "price": 9.83,
+      "price_date": "24 Dec 2026",
       "match_confidence": 0.837,
       "needs_review": true
     },
@@ -527,8 +527,8 @@
       "matched_fund_name": "FTIF - TEMPLETON GLOBAL TOTAL RETURN FUND A(MDIS) USD",
       "manager": "TEMPLETON ASSET MANAGEMENT LTD",
       "currency": "USD",
-      "price": 7.4,
-      "price_date": "23 Dec 2026",
+      "price": 7.42,
+      "price_date": "24 Dec 2026",
       "match_confidence": 0.562,
       "needs_review": true
     },
@@ -538,8 +538,8 @@
       "matched_fund_name": "PIMCO GIS INCOME FUND ADMIN SGD-H MDIST",
       "manager": "PIMCO ASIA PTE LTD",
       "currency": "SGD",
-      "price": 8.67,
-      "price_date": "23 Dec 2026",
+      "price": 8.68,
+      "price_date": "24 Dec 2026",
       "match_confidence": 0.737,
       "needs_review": true
     },
@@ -549,8 +549,8 @@
       "matched_fund_name": "FTGF ROYCE US SMALL CAP OPPORTUNITY FUND CLASS A AUDH ACC",
       "manager": "LEGG MASON ASSET MANAGEMENT (S) PTE LTD",
       "currency": "AUD",
-      "price": 295.62,
-      "price_date": "23 Dec 2026",
+      "price": 296.65,
+      "price_date": "24 Dec 2026",
       "match_confidence": 0.571,
       "needs_review": true
     },
@@ -703,8 +703,8 @@
       "matched_fund_name": "FTSF - TEMPLETON SHARIAH GLOBAL EQUITY FUND A (ACC) SGD",
       "manager": "TEMPLETON ASSET MANAGEMENT LTD",
       "currency": "SGD",
-      "price": 20.32,
-      "price_date": "23 Dec 2026",
+      "price": 20.37,
+      "price_date": "24 Dec 2026",
       "match_confidence": 0.929,
       "needs_review": false
     },
