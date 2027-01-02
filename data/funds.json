@@ -1,6 +1,6 @@
 {
   "source": "https://sslsecure.maybank.com.sg/scripts/mbb_ut_pricelist.jsp",
-  "last_scraped": "2027-01-02T05:25:52+00:00",
+  "last_scraped": "2027-01-02T18:00:10+00:00",
   "matched_count": 66,
   "unmatched_count": 4,
   "funds": [
@@ -516,8 +516,8 @@
       "matched_fund_name": "NEUBERGER BERMAN STRATEGIC INCOME FUND USD I DISTRIBUTING CLASS",
       "manager": "NEUBERGER BERMAN",
       "currency": "USD",
-      "price": 9.82,
-      "price_date": "30 Dec 2026",
+      "price": 9.75,
+      "price_date": "31 Dec 2026",
       "match_confidence": 0.837,
       "needs_review": true
     },
@@ -538,8 +538,8 @@
       "matched_fund_name": "PIMCO GIS INCOME FUND ADMIN SGD-H MDIST",
       "manager": "PIMCO ASIA PTE LTD",
       "currency": "SGD",
-      "price": 8.6,
-      "price_date": "30 Dec 2026",
+      "price": 8.52,
+      "price_date": "31 Dec 2026",
       "match_confidence": 0.737,
       "needs_review": true
     },
